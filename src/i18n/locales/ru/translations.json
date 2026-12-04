@@ -20,17 +20,17 @@
     ]
   },
   "footer": {
-    "name": "Алексей Хохлов",
+    "name": "Алексей Омельченко",
     "description": "Превращаю идеи в работающие и отзывчивые интерфейсы.\n Готов внести вклад в создание отличных продуктов.",
     "contactMe": "Связаться со мной",
     "github": "Moй GitHub",
     "toTop": "Наверх",
-    "madeBy": "ALEXEY HOHLOV <accent>©2025</accent>"
+    "madeBy": "ALEXEY OMELCHENKO <accent>©2025</accent>"
   },
   "greetings": {
     "title": "Добро пожаловать",
     "subtitle": "Чистый код. <accent>Эффективные решения</accent>",
-    "name": "<accent>Алексей Хохлов</accent>. Frontend-разработчик",
+    "name": "<accent>Алексей Омельченко</accent>. Frontend-разработчик",
     "description": "Познакомьтесь с моими работами и навыками",
     "button": "Далее"
   },
