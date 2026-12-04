@@ -20,17 +20,17 @@
     ]
   },
   "footer": {
-    "name": "Alexey Hohlov",
+    "name": "Alexey Omelchenko",
     "description": "Turning ideas into functional and responsive interfaces.\n Ready to build great products.",
     "contactMe": "Get in touch",
     "github": "My GitHub",
     "toTop": "Back to top",
-    "madeBy": "ALEXEY HOHLOV <accent>©2025</accent>"
+    "madeBy": "ALEXEY OMELCHENKO <accent>©2025</accent>"
   },
   "greetings": {
     "title": "Welcome",
     "subtitle": "Clean code. <accent>Efficient solutions</accent>",
-    "name": "<accent>Alexey Hohlov</accent>. Frontend Developer",
+    "name": "<accent>Alexey Omelchenko</accent>. Frontend Developer",
     "description": "Discover my projects and skills",
     "button": "Continue"
   },
