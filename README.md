@@ -1,6 +1,6 @@
 # Моя личная страница
 
-[Ссылка](https://alexey-hohlov.github.io) на live-демо, деплой на GitHub Pages 🌎
+[Ссылка](https://alexey-oml.github.io) на live-демо, деплой на GitHub Pages 🌎
 
 <img width="768" alt="screenshot" src="https://github.com/user-attachments/assets/e6792d23-0ae7-4efa-8b9b-11a1b9e9e478" />
 
@@ -37,7 +37,7 @@ yarn dev
 
 # My Personal Page
 
-[Live Demo](https://alexey-hohlov.github.io) deployed on GitHub Pages 🌎
+[Live Demo](https://alexey-oml.github.io) deployed on GitHub Pages 🌎
 
 This is the new version of my portfolio website. The project has been completely rebuilt: the architecture has been updated, the design has been replaced, and migration to Vite has been completed. Key improvements include abandoning a number of third-party libraries in favor of custom implementations and a complete redesign of all interface components.
 
