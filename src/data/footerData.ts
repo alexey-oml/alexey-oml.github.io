@@ -18,7 +18,7 @@ export const MAIL_LINK = {
 };
 
 export const GITHUB_LINK = {
-  title: 'alexey-hohlov',
+  title: 'alexey-oml',
   href: 'https://github.com/alexey-hohlov',
   Icon: GithubIcon,
 };
